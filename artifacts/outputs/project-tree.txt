@@ -1,0 +1,41 @@
+producer-consumer-demo
+|-- pom.xml
+|-- README_RUN.md
+|-- REPORT_ASSETS.md
+|-- REPORT_MAPPING.md
+|-- CustomBlockingQueueTest.java
+|-- ProducerConsumerPatternsTest.java
+|-- ProducerConsumerSafetyLivenessTest.java
+|-- artifacts
+|   \-- outputs
+|       |-- allure.txt
+|       |-- demo-run.txt
+|       |-- mvn-surefire-report.txt
+|       |-- mvn-test.txt
+|       |-- mvn-verify.txt
+|       \-- project-tree.txt
+|-- src
+|   |-- main
+|   |   \-- java
+|   |       \-- org
+|   |           \-- example
+|   |               \-- producerconsumer
+|   |                   |-- BufferSnapshot.java
+|   |                   |-- Consumer.java
+|   |                   |-- Producer.java
+|   |                   |-- ProducerConsumerDemo.java
+|   |                   \-- SingleSlotBuffer.java
+|   \-- test
+|       \-- java
+|           \-- org
+|               \-- example
+|                   \-- producerconsumer
+|                       \-- SingleSlotBufferTest.java
+\-- target
+    |-- allure-results
+    |-- reports
+    |   \-- surefire.html
+    |-- site
+    |   \-- jacoco
+    |       \-- index.html
+    \-- surefire-reports

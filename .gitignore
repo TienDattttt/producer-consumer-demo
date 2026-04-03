@@ -1,0 +1,9 @@
+.idea/
+.tools/
+.m2/
+.m2home/
+target/
+
+# Local temporary logs
+artifacts/outputs/allure-server.txt
+artifacts/outputs/allure-server-error.txt
